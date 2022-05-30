@@ -10,6 +10,7 @@
 * Упрощена, но не переписана полностью для сохранения обратной совместимости и минимального вмешательства в проектные снепшоты
 * [components.json](https://github.com/surfstudio/SurfAndroidStandard/blob/main/buildSrc/components.json) описывает все компоненты в json-формате, затем файл парсится, и компоненты подключаются с помощью отдельных утилит, описанных в buildSrc, таким образом вся информация о компонентах AS доступна через kotlin-классы
 * Для простоты и минимизации времени сборки из нее исключены примеры (samples к модулям) и deprecated-модули (таким образом также уменьшается связность, упрощается внесение изменений в AS). При необходимости можно любой компонент включить/исключить из билда (свойство `"disabled": true` в `components.json`), для samples `"enabled_samples": false`, [пример](https://github.com/surfstudio/SurfAndroidStandard/blob/main/buildSrc/components.json#L218) (сборку можно настраивать гибко при необходимости, например, включить нужный sample локально)
+   * чтобы изменения были доступны в snapshot-ветках, необходим merge с веткой main
 * Упрощена [логика версионирования](https://github.com/surfstudio/SurfAndroidStandard/blob/main/buildSrc/src/main/kotlin/ru/surfstudio/android/build/utils/Utils.kt)
 
 ## Project snapshot branches
