@@ -9,7 +9,7 @@ Surf Android Standard (Internal Wiki)
 
 У каждого компонента есть своя версия. Все библиотеки в компоненте будут иметь одну версию, соответствующую версии компонента.
 
-Все компоненты описаны в файле [components.json](https://github.com/surfstudio/SurfAndroidStandard/blob/dev/main/buildSrc/components.json)
+Все компоненты описаны в файле [components.json](https://github.com/surfstudio/SurfAndroidStandard/blob/main/buildSrc/components.json)
 
 ----
 
