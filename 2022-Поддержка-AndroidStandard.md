@@ -22,3 +22,7 @@
 Publishing ru.surfstudio.android:version-plugin:0.5.0-BET.35 to https://artifactory.surfstudio.ru/artifactory/libs-release-local
 ```
 <img width="1403" alt="Снимок экрана 2022-05-30 в 13 52 11" src="https://user-images.githubusercontent.com/22121595/170977410-b6c0cffe-e513-427e-a8b5-d0b3f7e9b3c1.png">
+
+## Остальное
+
+* [permission lib](https://github.com/surfstudio/SurfAndroidStandard/tree/main/permission) Разделение библиотек (permission, permission-deprecated) возникло из-за разных подходов к навигации (permission-deprecated использует старую навигацию на основе [core-navigation](https://github.com/surfstudio/SurfAndroidStandard/tree/main/core-navigation), в то время как permission мигрировал на [новую навигацию](https://github.com/surfstudio/SurfAndroidStandard/tree/main/navigation). Таким образом, если ваш проект основан на старой навигации, и миграция не планируется, то permission-deprecated лучше подходит, несмотря на свое название (аналогично для библиотек, использующих permission: location-deprecated, picture-provider-deprecated)
